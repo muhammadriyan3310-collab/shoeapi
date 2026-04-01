@@ -1,0 +1,9 @@
+{
+
+
+    "products": [
+    { "id": 1, "name": "Shoes", "price": 1000 },
+    { "id": 2, "name": "Shirt", "price": 500 },
+    { "id": 3, "name": "kameez", "price": 1500 }
+  ]
+}
